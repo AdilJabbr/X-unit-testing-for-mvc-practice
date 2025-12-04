@@ -1,0 +1,11 @@
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\bin\Debug\net8.0\ClassLibraryForXUnitTest.deps.json
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\bin\Debug\net8.0\ClassLibraryForXUnitTest.dll
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\bin\Debug\net8.0\ClassLibraryForXUnitTest.pdb
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\obj\Debug\net8.0\ClassLibraryForXUnitTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\obj\Debug\net8.0\ClassLibraryForXUnitTest.AssemblyInfoInputs.cache
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\obj\Debug\net8.0\ClassLibraryForXUnitTest.AssemblyInfo.cs
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\obj\Debug\net8.0\ClassLibraryForXUnitTest.csproj.CoreCompileInputs.cache
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\obj\Debug\net8.0\ClassLibraryForXUnitTest.dll
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\obj\Debug\net8.0\refint\ClassLibraryForXUnitTest.dll
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\obj\Debug\net8.0\ClassLibraryForXUnitTest.pdb
+C:\Users\adilj\OneDrive\Desktop\Praktika\ClassLibraryForXUnitTest\ClassLibraryForXUnitTest\obj\Debug\net8.0\ref\ClassLibraryForXUnitTest.dll

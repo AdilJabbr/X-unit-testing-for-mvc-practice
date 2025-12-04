@@ -1,0 +1,6 @@
+@Api_For_XUnit_Practice_HostAddress = http://localhost:5046
+
+GET {{Api_For_XUnit_Practice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
